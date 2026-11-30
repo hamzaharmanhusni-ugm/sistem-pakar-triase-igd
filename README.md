@@ -24,6 +24,8 @@ Penjelasan lengkap: [Representasi Pengetahuan](<01 - Representasi Pengetahuan.md
 
 | Dokumen | Berkas |
 | --- | --- |
+| Laporan Kelompok 1 (versi commit `c42879d`) | [`docs/Laporan_Sistem_Pakar_Triase_IGD.md`](<docs/Laporan_Sistem_Pakar_Triase_IGD.md>) |
+| Pegangan presentasi tim (naskah demo, bank pertanyaan) | [`docs/Presentasi Sistem Pakar Triase IGD.docx`](<docs/Presentasi Sistem Pakar Triase IGD.docx>) |
 | Laporan akhir (PDF/Word) | [`docs/Laporan Akhir - Sistem Pakar Triase IGD.pdf`](<docs/Laporan Akhir - Sistem Pakar Triase IGD.pdf>) · sumber: [`docs/Laporan Akhir.md`](<docs/Laporan Akhir.md>) |
 | Presentasi kelas | [`deck/Presentasi Sistem Pakar Triase IGD.pptx`](<deck/Presentasi Sistem Pakar Triase IGD.pptx>) |
 | Materi pendukung (PPT) | [`deck/Materi Representasi Pengetahuan dan Penalaran.pptx`](<deck/Materi Representasi Pengetahuan dan Penalaran.pptx>) |
